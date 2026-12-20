@@ -33,7 +33,7 @@ ingredients:
 6. Add cognac. Wait about a minute for the alcohol to boil/simmer off.
 7. Add the langostino and any juices the lobsters were packed in to the pan. Simmer to allow mixture to reduce further about a minute.
 8. Deglaze pan with some chicken broth but not all. Adjust heat to a simmer.
-9. Once everything is brought back to a simmer, add tomatoes and the other half of olive oil. return to a simmer.
+9. Once everything is brought back to a simmer, add tomatoes and the other half of olive oil. return to a simmer. Salt the mixture and taste. Repeat until desired saltiness achieved.
 10. Add al dente pasta to the sauce with about a quarter cup of pasta water. Continue to simmer. With a pair of tongs, continue to grab the noodles, lift, and set down the noodles in the sauce. This action will allow the starches to emulsify the mixture. If too thick add some chicken broth. Continue this for a few minutes until pasta is finished cooking and the sauce comes together.
 11. Remove from heat and allow to cool. The sauce will continue to thicken as the mixture cools.
 12. Serve by grabbing some pasta, place in bowl, spoon sauce and langostino over top. Finish with the garnish by grating the parmesan over the top of the bowl and sprinkling basil and pepper on top of the parmesan.
