@@ -3,7 +3,7 @@ title: "Buttermilk Biscuits "
 category: Breads
 servings: 8
 ingredients:
-  - "2 cups all purpose flour "
+  - "2 cups self-rising flour "
   - "6 tablespoons butter "
   - "1 cup buttermilk "
   - "1 teaspoon salt "
